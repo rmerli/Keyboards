@@ -1,0 +1,9 @@
+[submodule "JJ60"]
+	path = JJ60
+	url = https://github.com/rmerli/JJ60.git
+[submodule "YuniPik"]
+	path = YuniPik
+	url = https://github.com/rmerli/YuniPik.git
+[submodule "TuenPiks"]
+	path = TuenPiks
+	url = https://github.com/rmerli/TuenPiks.git
